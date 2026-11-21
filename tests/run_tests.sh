@@ -18,6 +18,8 @@ BUILD=$(sed -n 's/^BUILD = \([0-9]*\).*/\1/p' tools/build.py)   # (the splash's 
 clang -O2 -std=gnu99 -Wall -Wextra -Wno-unused-parameter -Wno-sign-compare -Wno-unused-function -Werror \
     -DHOST_BUILD="\"BUILD $BUILD\"" -Ifirmware/src -Ibuild/gen tests/host/host.c -o build/host
 build/host check
+clang -O2 -std=gnu99 -Wall -Wextra -Werror -Ifirmware/hal tests/host/flash_id.c -o build/flash_id
+build/flash_id
 build/host sustain
 build/host struck
 build/host fxtails | tail -1

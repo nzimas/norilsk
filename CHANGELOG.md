@@ -2,6 +2,16 @@
 
 From build 5 the releases carry build numbers, not versions: build 5 follows 0.04, the next is build 6.
 
+## Build 49 (2026-11-21): the UC25HQ80 flash chip of newer FM-1 units
+
+- FM-1 units with the UC25HQ80 flash chip (JEDEC ID B36014), sold from autumn 2026 with the maker's name under the
+  screen, are supported: Norilsk saves sessions, snapshots and presets to their flash, and the update loader and the
+  rescue mode install on them. Before, the chip was taken for an unknown one: nothing was saved and the loader
+  refused to install. `fm1_flash_id.h` accepts it beside the P25Q80 (856014) at boot, in the rescue mode and in the
+  loader; both are 1 MiB and take the same commands, so the flash driver is unchanged (as Tonitor build 72). Not yet
+  tested on such a unit; on units with the P25Q80 nothing changes.
+- Tests: `flash_id` (both IDs accepted, others refused).
+
 ## Build 48 (2026-10-29): scattered strikes; families and recipes picked from a list
 
 - **Engine generation 8**: ANVIL, STAMP, RIVET and SHEET strike at the key, then again while it is held, on a very
