@@ -21,7 +21,8 @@ at will: as fit for noise experiments as for slow, dark ambient.
 State: **build 49**. Each build is described in `CHANGELOG.md`. Norilsk was called Molecular until build 17.
 
 Norilsk runs on FM-1 units with either flash chip: the Puya P25Q80 of earlier units and the UC25HQ80 of units sold
-from autumn 2026, with the maker's name under the screen (from build 49; not yet tested on a unit with the UC25HQ80).
+from autumn 2026, with the maker's name under the screen (from build 49). Not yet tried on a newer unit: it should
+work, and I will test it as soon as I have one.
 
 # Manual
 
